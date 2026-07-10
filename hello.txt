@@ -2,4 +2,6 @@ hello
 druga linia
 trzecia linia
 linia czwarta
-zmiana tylko na branchu
+zmiana tylko na branch
+conflict
+
