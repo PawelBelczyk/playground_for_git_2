@@ -1,3 +1,4 @@
 hello
 druga linia
 trzecia linia
+conflict
