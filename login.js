@@ -1,0 +1,2 @@
+function loginUser(){}
+//validation
